@@ -91,6 +91,3 @@ smart/
 └── .gitignore
 ```
 
-## License
-
-Academic / personal project — use and modify as needed.
