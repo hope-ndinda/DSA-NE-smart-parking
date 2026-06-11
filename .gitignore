@@ -1,0 +1,25 @@
+# Compiled binary
+SmartParkingSystem
+SmartParkingSystem.exe
+
+# Object files
+*.o
+*.obj
+
+# Debug / build output
+*.out
+*.exe
+build/
+dist/
+bin/
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
